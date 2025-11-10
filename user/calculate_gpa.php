@@ -23,7 +23,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $error = 'Please enter grades for at least one course';
     } else {
         try {
-            $pdo->beginTransaction();
+            $pdo->beginTransaction(); 
             
             $totalPoints = 0;
             $totalCredits = 0;
@@ -89,7 +89,7 @@ $hasInternship = false;
 foreach ($courses as $course) {
     if ($course['has_internship']) {
         $hasInternship = true;
-        break;
+        break; 
     }
 }
 
